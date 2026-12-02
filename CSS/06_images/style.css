@@ -4,17 +4,17 @@
   box-sizing: border-box;
 }
 
-/* .container {
+.container {
   height: 800px;
   width: 800px;
   border: 2px solid black;
-
 }
 
-
-.container img{
-      object-fit: contain;
-} */
+.images {
+  object-fit: contain;
+  height: 800px;
+  width: 800px;
+}
 
 .background {
   /* background-image: url("https://images.pexels.com/photos/16771889/pexels-photo-16771889.jpeg"); */
@@ -23,5 +23,4 @@
   height: 800px;
   background-size: contain;
   background-repeat: no-repeat;
-
 }

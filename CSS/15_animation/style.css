@@ -26,8 +26,7 @@
 }
 
 @keyframes box {
-  0%,
-  100% {
+  0% {
     transform: translate(0, 0);
   }
   25% {
@@ -51,7 +50,7 @@
   border-radius: 5px;
   animation-name: button;
   animation-duration: 2s;
-  animation-iteration-count:infinite;
+  animation-iteration-count: infinite;
   animation-fill-mode: backwards;
 }
 
@@ -85,35 +84,31 @@
   }
 }
 
-
 .sun {
   height: 800px;
   width: 800px;
   border: 2px solid black;
-   border-radius: 50%;
-   margin: 50px auto;
-   background-image: radial-gradient(circle,yellow,red);
-    animation-name: sun;
+  border-radius: 50%;
+  margin: 50px auto;
+  background-image: radial-gradient(circle, yellow, red);
+  animation-name: sun;
   animation-duration: 5s;
   animation-iteration-count: infinite;
-   
 }
 
-.earth{
+.earth {
   height: 200px;
   width: 200px;
   border: 2px double black;
   border-radius: 50%;
-  background-image:radial-gradient(rgb(142, 142, 255),rgb(64, 255, 64));
- 
-
+  background-image: radial-gradient(rgb(142, 142, 255), rgb(64, 255, 64));
 }
 
-
-@keyframes sun{
-  from{
+@keyframes sun {
+  from {
     transform: rotate(0deg);
-  }to {
+  }
+  to {
     transform: rotate(360deg);
   }
 }

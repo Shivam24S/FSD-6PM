@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    overflow-x: hidden;
+    /* overflow-x: hidden; */
 }
 
 .container{
@@ -10,6 +10,8 @@
     height: 300px;
     width: 300px;
     border: 2px solid black;
-    /* overflow: visible; */
-    overflow-x: hidden;
+    /* overflow: hidden; */
+    /* overflow-x: hidden; */
+    overflow-x: scroll;
+    /* overflow-y: scroll; */
 }
