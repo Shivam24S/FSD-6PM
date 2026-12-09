@@ -1,0 +1,14 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  border: 5px double black;
+}
+
+.row {
+  border: 2px dotted rgb(0, 132, 255);
+  /* height: 100px; */
+}
