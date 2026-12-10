@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  border: 6px solid black;
+}
+
+.row {
+  border: 5px solid rgb(255, 145, 0);
+}
+
+.col {
+  border: 4px dotted green;
+  height: 100px;
+}
+
+.col-1 {
+  border: 4px dotted blueviolet;
+}
+
+
+.col-3,.col-4,.col-5,.col-12{
+    border: 4px dotted rgb(43, 226, 226);
+}

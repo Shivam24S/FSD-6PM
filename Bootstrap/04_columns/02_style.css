@@ -1,0 +1,17 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  border: 6px solid blueviolet;
+}
+
+.row {
+  border: 4px solid turquoise;
+}
+
+.col-5,.col-3,.col-2 {
+  border: 3px solid  orange;
+}
