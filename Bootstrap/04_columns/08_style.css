@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  border: 6px solid #064e3b;
+}
+.row {
+  border: 4px solid #059669;
+}
+.col {
+  border: 3px solid #d4af37;
+  height: 200px;
+}
+
+.col-6 {
+  border: 3px solid red;
+  height: 200px;
+}
+
+
+.col-8{
+    border: 3px solid blue;
+     height: 200px;
+
+}
+
+.col-4{
+    border: 3px solid burlywood;
+     height: 200px;
+}
