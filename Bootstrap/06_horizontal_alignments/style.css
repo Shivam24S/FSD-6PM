@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  border: 5px solid black;
+}
+
+.row {
+  border: 2px solid red;
+}
+
+
+.col-md-3 {
+  border: 3px dotted gray;
+  height: 200px;
+}
