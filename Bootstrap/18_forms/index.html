@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Forms</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col mt-5">
+                <form class="shadow rounded-5 p-4">
+                    <h1 class="text-center">forms</h1>
+                    <div class="m-3">
+                        <label for="name">Name</label>
+                        <input type="text" placeholder="enter your name" />
+                    </div>
+
+                    <div class="m-3">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" class="form-control" placeholder="enter your name" required />
+                    </div>
+
+
+
+                    <div class="m-3">
+                        <label for="email" class="form-label">email</label>
+                        <input type="email" class="form-control" readonly value="email@gmail.com"
+                            placeholder="enter your name" />
+                    </div>
+
+                    <div class="m-3">
+                        <label for="Phone Number" class="form-label">Phone Number</label>
+                        <input type="number" class="form-control" readonly value="email@gmail.com"
+                            placeholder="enter your name" />
+                    </div>
+
+                    <div class="m-3">
+                        <label for="Number" class="form-label">Number</label>
+                        <input type="number" class="form-control form-control-lg">
+                        <small class="text-muted text-secondary">+91 only</small>
+
+                    </div>
+
+                    <div class="m-3">
+                        <input type="checkbox" class="form-check-input">
+
+                        <span><label for="checkbox">i agree terms condition</label></span>
+
+                    </div>
+
+
+                    <div class="m-3">
+                        <input type="radio" class="form-check-input" name="radio">
+
+                        <span><label for="yes">yes</label></span>
+                        <input type="radio" class="form-check-input" name="radio">
+
+                        <span><label for="no">no</label></span>
+
+                    </div>
+
+                    <div class="m-3">
+                        <label for="street" class="form-label">street</label>
+                        <input type="number" class="form-control form-control-sm" placeholder="enter street name" />
+                    </div>
+
+                    <div class="m-3">
+                        <label for="street" class="form-label">country</label>
+                        <input type="text" list="dataList" class="form-control" placeholder="enter county name" />
+                        <datalist id="dataList">
+                            <option value="us">us</option>
+                            <option value="india">india</option>
+                            <option value="china">china</option>
+                        </datalist>
+                    </div>
+
+                    <div class="m-3">
+                        <label for="address" class="form-label">address</label>
+                        <textarea class="form-control" placeholder="enter your address" rows="5"></textarea>
+
+                    </div>
+
+                    <div class="m-3">
+                        <input type="range" class="form-range">
+                    </div>
+
+                    <div class="m-3">
+
+                        <label for="file" class="form-label">
+                            file
+                        </label>
+                        <input type="file" class="form-control">
+                    </div>
+
+                    <div class="form-floating mb-3">
+                        <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+                        <label for="floatingInput">Email address</label>
+                    </div>
+                    <div class="form-floating">
+                        <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+                        <label for="floatingPassword">Password</label>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
